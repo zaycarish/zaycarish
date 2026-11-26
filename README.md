@@ -19,3 +19,7 @@
 - 🖥️ [Zaycarish OS](https://zaycarish.com)
 - Split/b
 
+## Updates
+
+currently working on an encryption software called Split/b 
+v0.2.0 alpha of Firewatch slated for late December 2026 while I focus on SB
