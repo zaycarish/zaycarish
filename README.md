@@ -23,3 +23,8 @@
 
 - currently working on an encryption software called Split/b 
 - v0.2.0 alpha of Firewatch slated for late December 2026 while I focus on SB
+
+## Current Work Allocation 
+- Developing SPLIT/b 
+- a passwordless file security platform using 
+AES-256 encryption and fragmentation.
