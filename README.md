@@ -28,3 +28,4 @@
 - Developing SPLIT/b 
 - a passwordless file security platform using 
 AES-256 encryption and fragmentation.
+- for Linux & Windows XP - 11
