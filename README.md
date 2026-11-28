@@ -18,6 +18,7 @@
 - 📊 ZSN Sentinel
 - 🖥️ [Zaycarish OS](https://zaycarish.com)
 - Split/b
+- ENCs Engine
 
 ## Updates
 
@@ -25,7 +26,7 @@
 - v0.2.0 alpha of Firewatch slated for late December 2026 while I focus on SB
 
 ## Current Work Allocation 
-- Developing SPLIT/b 
+- Developing SPLIT/b & the ENCs (Encrypt & Split) Engine 
 - a passwordless file security platform using 
 AES-256 encryption and fragmentation.
 - for Linux & Windows XP - 11
