@@ -26,7 +26,8 @@
 - v0.2.0 alpha of Firewatch slated for late December 2026 while I focus on SB
 
 ## Current Work Allocation 
-- Developing SPLIT/b & the ENCs (Encrypt & Split) Engine 
+- Developing SPLIT/b & the ENCs (Encrypt & Split) Engine
+- LM Studio Qwen 4 Abliteration testing and benchmarking
 - a passwordless file security platform using 
 AES-256 encryption and fragmentation.
-- for Linux & Windows XP - 11
+- for Linux & Windows 10 - 11
