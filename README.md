@@ -5,7 +5,7 @@
 |**Host**     |Independent Developer                                                                                       |
 |**Kernel**   |Self-Taught Systems Developer                                                                               |
 |**IDE**      |VS Code · Notepad++ · GitHub Codespaces · Codex                                                             |
-|**Languages**|Bash / Shell · C++ · C · HTML · CSS · JavaScript · PowerShell                                               |
+|**Languages**|Bash / Shell · C+ · C · HTML · CSS · PowerShell · Rust · Python 3.12                                          |
 |**Tools**    |Docker · Git / GitHub · systemd · Tailscale · SSH · Cloudflare · Jellyfin · Virtualization                  |
 |**Hobbies**  |Gaming · Science Fiction · Self-hosting · Linux Tinkering · Movies & Cinema · Homelabbing · Cities: Skylines|
 |**Website**  |[zaycarish.com](https://zaycarish.com)                                                                      |
